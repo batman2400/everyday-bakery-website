@@ -1,6 +1,6 @@
 # Everyday Bakery and Cafe
 
-Simple procedural PHP and MySQL e-commerce assignment project with Tailwind CSS via CDN.
+Professional PHP + MySQL bakery e-commerce website with responsive storefront, secure cart/checkout flow, customer order history, and admin order/product management.
 
 ## Requirements
 
@@ -15,7 +15,8 @@ Simple procedural PHP and MySQL e-commerce assignment project with Tailwind CSS 
 3. Open phpMyAdmin at http://localhost/phpmyadmin.
 4. Create a new database import by selecting Import and choosing database.sql.
 5. Open the app in browser:
-   - http://localhost/Eveyday%20Bakery%20and%20Cafe%20%20e-commerce%20webiste/index.php
+   - `http://localhost:8080/index.php` (if using `php -S localhost:8080`)
+   - or your XAMPP `htdocs` path URL.
 
 ## Default Admin Account
 
@@ -24,16 +25,18 @@ Simple procedural PHP and MySQL e-commerce assignment project with Tailwind CSS 
 
 ## Main Pages
 
-- index.php: storefront with product list and add to cart.
-- login.php: login page.
-- register.php: customer registration page.
-- admin.php: admin dashboard to add products.
-- cart.php: session-based shopping cart.
-- checkout.php: checkout placeholder page.
-- logout.php: logout and session clear.
+- `index.php`: professional storefront with search, category filters, sort, and improved product cards.
+- `cart.php`: quantity stepper controls, pricing summary, and delivery/service fee breakdown.
+- `checkout.php`: one-step checkout with delivery/pickup options, adaptive validations, and order placement.
+- `account.php`: customer order history and delivery tracking details.
+- `admin.php`: product management (price/category/stock/visibility) and order status updates.
+- `login.php` / `register.php`: secure authentication screens.
+- `logout.php`: CSRF-protected logout endpoint.
 
 ## Notes
 
-- Database connection is in db.php using PDO.
-- Tailwind CSS is loaded from CDN in each page.
-- Cart data is stored in PHP session.
+- Database connection is in `db.php` using PDO.
+- Shared helpers are in `includes/bootstrap.php`.
+- Shared layout is in `header.php` and `footer.php`.
+- Custom styles are in `assets/styles.css`.
+- Cart data is stored in PHP session, while orders are persisted in MySQL (`orders`, `order_items`).
